@@ -11,3 +11,5 @@ Today's weather is just awesome.
 Enjoy your time.
 
 **Good Bye!!**
+
+Take care
